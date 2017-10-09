@@ -1,8 +1,6 @@
-# Heroku
-
 Deploy Rails application to Heroku see <https://devcenter.heroku.com/articles/getting-started-with-rails5>
 
-## Setup
+# Setup
 首先進入專案的資料夾下
 ```bash
 cd CatenChurch
@@ -37,7 +35,7 @@ group :production do
 end
 ```
 
-### Setup Git
+## Setup Git
 Heroku 使用 git 部署，當你把程式 push 到 Heroku 的 remote 時，Heroku 會開始一連串的自動化部署
 
 所以還沒有 git 的專案，需初始化 git
@@ -57,7 +55,7 @@ $ heroku create
 $ git config --list | grep heroku
 ```
 
-## Deploy
+# Deploy
 
 ```bash
 $ git push heroku master
