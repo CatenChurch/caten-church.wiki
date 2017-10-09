@@ -1,5 +1,3 @@
-# Scheduled Task 定時任務
-
 `ActiveJob` + `Rake Task` + `Corntab` 這種架構適合:
 
 - 穩定
@@ -7,7 +5,7 @@
 
 寫個 ActiveJob 用 Rake task 包起來成為一個可以在bash上調用的命令
 
-## Heroku Scheduler
+# Heroku Scheduler
 
 Heroku 上並沒有提供 `Corntab`，在 Heroku 上做排程任務
 
