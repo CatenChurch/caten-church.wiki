@@ -80,13 +80,17 @@ production:
 
 ## Procfile and Dyno
 
-setup a Procfile
+新增一個 `Procfile` 在 `CatenChurch` 資料夾下
 
 ```
 # Procfile
 web: bundle exec puma -C config/puma.rb
 sidekid: bundle exec sidekiq -C config/sidekiq.yml
 ```
+
+這邊 `Puma` 使用了 `config/puma.rb` 的設定，`sidekiq` 使用了 `config/sidekiq.yml` 的設定
+
+請參考 [Puma](#) 與 [Sidekiq](#)
 
 open web dyno and sidekid worker
 
