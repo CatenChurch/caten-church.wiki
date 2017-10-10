@@ -1,6 +1,6 @@
 Welcome to the CatenChurch wiki!
 
-- [Ruby and RVM](https://github.com/CatenChurch/CatenChurch/wiki/Ruby-and-RVM)
+- [RVM Gem Rails](https://github.com/CatenChurch/CatenChurch/wiki/RVM-Gem-Rails)
 - [Heroku](https://github.com/CatenChurch/CatenChurch/wiki/Heroku)
 - [Scheduled Task](https://github.com/CatenChurch/CatenChurch/wiki/Scheduled-Task)
 
