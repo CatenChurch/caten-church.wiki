@@ -14,6 +14,7 @@ Github <https://github.com/Homebrew/brew/>
 # 安裝相關
 $ brew install somthing
 $ brew uninstall somthing
+$ brew reinstall somthing
 $ brew link somthing
 $ brew info somthing
 # 更新相關
@@ -24,6 +25,12 @@ $ brew upgrade
 $ brew serivces list
 $ brew serivces start somthing
 $ brew serivces stop somthing
+```
+
+brew 還有很多其他的分類，例如想要安裝的東西是應用程式，舉個 atom 編輯器為例好了
+
+```bash
+$ brew cask install atom
 ```
 
 # Cakebrew : brew GUI
