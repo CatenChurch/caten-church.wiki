@@ -25,6 +25,7 @@ $ rvm --default use 2.3
 ```
 
 # Gem
+
 Gem 就是 Ruby 開發者共享的函式庫，Rails 也是 Ruby 的一個 Gem
 
 設定安裝 Gem 時不要安裝文檔，於 `~/.gemrc` 加上這行
@@ -44,4 +45,16 @@ $ rvm use 2.3@rails501
 $ rvm use 2.3@default
 ```
 
-# Rails
+# Install Rails 5.0.1
+
+因為此網站是 Rails 5.0.1
+
+```bash
+$ gem install rails -v 5.1.4
+```
+
+若想安裝最新的 Rails
+
+```bash
+$ gem install rails
+```
