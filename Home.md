@@ -1,5 +1,6 @@
 Welcome to the CatenChurch wiki!
 
+- [Brew](https://github.com/CatenChurch/CatenChurch/wiki/Brew)
 - [RVM Gem Rails](https://github.com/CatenChurch/CatenChurch/wiki/RVM-Gem-Rails)
 - [Heroku](https://github.com/CatenChurch/CatenChurch/wiki/Heroku)
 - [Scheduled Task](https://github.com/CatenChurch/CatenChurch/wiki/Scheduled-Task)
